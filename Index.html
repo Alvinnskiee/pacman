@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PacMan Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>PacMan Game</h1>
+    <div id="game-container">
+        <div class="game-info">
+            <div>Score : <span id="score">0</span></div>
+            <div>Nyawa : <span id="nyawa">3</span></div>
+        </div>
+
+        <div id="gameBoard"></div>
+        <div class="control">
+            <button id="startBtn">Start Game</button>
+            <button id="restartBtn">restart Game</button>
+        </div>
+    </div>
+        <div id="game-over" class="game-over">
+            <h1>Game Over</h1>
+            <p>Skor Akhir</p>
+        </div>
+        <div id="game-won" class="game-won">
+            <h1>You WINN!!</h1>
+            <p>Skor Akhir : <span id="win-score">0</span></p>
+            <button>Restart Game</button>
+        </div>
+</body>
+</html>
